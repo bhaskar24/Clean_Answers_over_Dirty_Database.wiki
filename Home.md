@@ -15,7 +15,7 @@ String Similarity Formula for two same type attributes (attrib1, attrib2)
 ```
 Levenstein Distance Formula for two same type attributes (attrib1, attrib2)
 ```
-            Similarity_Score = {140 - [Length.attrib1 - Length(attrib1 INTERSECTION attrib2)]} / 140
+            Similarity_Score = {Length.Levenstein Distance (attrib1, attrib2)} / Length.(attrib1 + attrib2)
 ```
 Longest Common Substring Formula for two same type attributes (attrib1, attrib2)
 ```
