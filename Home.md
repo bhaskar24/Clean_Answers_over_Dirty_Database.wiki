@@ -5,7 +5,6 @@
 ![](https://github.com/bhaskar24/Clean_Answers_over_Dirty_Database/blob/master/LCS_and_Twitter_String_Similarity.png)
 
 ![](https://github.com/bhaskar24/Clean_Answers_over_Dirty_Database/blob/master/leve.png)
-
 ***
 
 
